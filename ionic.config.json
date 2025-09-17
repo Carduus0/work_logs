@@ -1,0 +1,7 @@
+{
+  "name": "work_logs",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
