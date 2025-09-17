@@ -1,0 +1,70 @@
+@use '../../styles/general.scss' as *;
+@use '../../styles/variables.scss' as *;
+
+.layout__content {
+  height: calc(100vh - $header-height);
+
+  box-sizing: border-box;
+  * {
+    box-sizing: border-box;
+  }
+}
+
+.right {
+  //flex-grow: 1;
+  background-color: #fafafa;
+  //transition: width 0.3s ease;
+}
+
+$header-height: $header-height;
+$sidebar-width-when-collapsed: 88px;
+$sidebar-width-when-expanded: 200px;
+
+.header {
+  height: $header-height;
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid $border-color;
+  background-color: #ffffff;
+  top: 0;
+  z-index: 0;
+  box-sizing: border-box;
+
+  &__logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 24px;
+    cursor: pointer;
+  }
+}
+
+#header-before-breadcrumbs > * {
+  height: 100%;
+}
+
+.breadcrumbs-wrapper {
+  flex: 1;
+  padding-left: 24px;
+  display: flex;
+  align-items: center;
+}
+
+.header {
+  position: relative;
+}
+
+//.right,
+//.header {
+//  margin-left: $sidebar-width-when-collapsed;
+//}
+
+.sidebar {
+  width: $sidebar-width-when-expanded;
+  height: 100%;
+  position: fixed;
+}
+
+.sidebar.collapsed {
+  width: $sidebar-width-when-collapsed;
+}

@@ -1,0 +1,64 @@
+button{
+  cursor: pointer;
+}
+.flex {
+  display: flex;
+
+  &.row {
+    flex-direction: row;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+    }
+  }
+
+  &.column {
+    flex-direction: column;
+  }
+
+  &.justify-center {
+    justify-content: center;
+  }
+
+  &.justify-between {
+    justify-content: space-between;
+  }
+
+  &.items-center {
+    align-items: center;
+  }
+
+  &.full-width {
+    width: 100%;
+  }
+
+  &.full-height {
+    height: 100%;
+  }
+
+  &.flex-grow {
+    flex-grow: 1;
+  }
+}
+
+@mixin small-screen {
+  @media (min-width: 320px) and (max-width: 650px) { @content; }
+}
+@mixin big-screen {
+  @media (min-width: 651px) { @content; }
+}
+
+// то, что не конфигурируется через themeOverrides у naive-ui
+.n-divider {
+  margin: 0 !important;
+  // TODO: связать этот цвет с переменной $border-color. для этого может понадобиться изменить структуру css файлов, чтобы избжать циклических импортов
+  --n-text-color: #d4d7de !important;
+  --n-color: #d4d7de !important;
+}
+.n-tree-node {
+  padding: 0 24px;
+}
+
+.card {
+  margin: 1.5em;
+}

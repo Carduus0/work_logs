@@ -1,0 +1,39 @@
+@use '@/styles/variables.scss';
+@use '@/styles/font.scss';
+@use '@/styles/layout-public.scss';
+@use '@/styles/three-in-one.scss';
+@use "@/styles/helpers.scss";
+
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 16px; /* default font size for desktop */
+  line-height: 20px;
+  box-sizing: border-box;
+  font-family: Inter , sans-serif;
+}
+@media (max-width: 768px) {
+  html, body {
+    font-size: 12px; /* font size for mobile */
+    line-height: 16px; /* line height for mobile */
+  }}
+
+#app {
+  width: 100%;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+

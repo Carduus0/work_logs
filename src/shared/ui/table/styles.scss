@@ -1,0 +1,61 @@
+.cell {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  text-align: left;
+
+  border-left: 1px solid #EBEEF5;
+  border-bottom: 1px solid #EBEEF5;
+  box-sizing: border-box;
+
+  background: none;
+  padding: 9px 12px;
+  margin-bottom: -1px;
+
+  &:first-child {
+    border-left: none;
+  }
+}
+
+.table-container {
+  position: relative;
+
+  table {
+    border: none;
+  }
+
+  :deep(.n-data-table-wrapper) {
+    border: none;
+
+    .n-data-table-thead {
+      background: transparent;
+
+      .n-data-table-th {
+        @extend .cell;
+        font-weight: 700;
+      }
+    }
+
+    .n-data-table-table {
+      .n-data-table-td {
+        @extend .cell;
+        color: #606266;
+      }
+    }
+  }
+}
+
+.table-loading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+

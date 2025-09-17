@@ -1,0 +1,41 @@
+.text-sm {
+  font-size: 14px;
+  line-height: 16px;
+}
+
+.cell {
+  text-align: left;
+
+  border-left: 1px solid #EBEEF5;
+  border-bottom: 1px solid #EBEEF5;
+  box-sizing: border-box;
+
+  height: 40px;
+
+  &:first-child {
+    border-left: none;
+  }
+}
+
+table {
+  @extend .text-sm;
+
+  border: none;
+  border-collapse: collapse;
+
+  thead {
+    th {
+      @extend .cell;
+      font-weight: 700;
+      padding: 0px 12px;
+    }
+  }
+
+  tbody {
+    color: #606266;
+    td {
+      @extend .cell;
+      padding: 0px 12px;
+    }
+  }
+}

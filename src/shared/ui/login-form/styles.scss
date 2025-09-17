@@ -1,0 +1,75 @@
+@use '@/styles/variables.scss' as *;
+.login-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 375px;
+  max-height: 375px;
+  background-color: #fff;
+  width: 100%;
+}
+
+.login-form-card {
+  width: 100%;
+  max-width: 375px;
+  max-height: 375px;
+  border: none;
+  background-color: #fff;
+
+  .n-card__content {
+    padding: 0px !important;
+  }
+
+  &__form {
+    margin-top: 48px;
+  }
+}
+
+.login-title {
+  color: $Color-Text-text-color-primary;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 40px;
+
+  margin-top: 48px;
+  margin-bottom: 0px;
+}
+.login-subtitle {
+  margin-top: 4px;
+  margin-bottom: 0px;
+  text-align: center;
+  color: $Color-Text-text-color-primary;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px; /* 133.333% */
+}
+
+.login-form-card__form {
+  :deep(.n-form-item > .n-form-item-label > .n-form-item-label__text) {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+    color: $Color-Text-text-color-regular;
+  }
+  :deep(.n-form-item input) {
+    &:-webkit-autofill {
+      transition: all 0s 50000s; // Откладываем сброс стилей на очень долгое время
+    }
+  }
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+
+  button {
+    width: 100%;
+  }
+}

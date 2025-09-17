@@ -1,0 +1,36 @@
+.layout {
+  &--public {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+
+    .flex {
+      display: flex;
+
+      &.row {
+        flex-direction: row;
+
+        @media (max-width: 768px) {
+          flex-direction: column;
+        }
+      }
+
+      &.column {
+        flex-direction: column;
+      }
+
+      &.justify-center {
+        justify-content: center;
+      }
+
+      &.items-center {
+        align-items: center;
+      }
+
+      &.full-height {
+        height: 100%;
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+@use 'src/styles/general.scss';
+
+// в css --, в sass без --
+$primary-color: #faf1e9;
+$secondary-color: #3a3434;
+$black: #000000;
+$white: #ffffff;
+$roulette: #e31820;
+$roulette2: #ffff00;
+$accent-color: #7ae44e;
+$Color-Text-text-color-primary: #303133;
+$Color-Text-text-color-disabled: #c0c4cc;
+$Color-Success-color-success: #67c23a;
+$Color-Text-text-color-regular: #606266;
+$Color-Error-color-error: #f56c6c;
+$Color-Border-border-color-darker: #cdd0d6;
+$Color-Border-border-color-hover: #c0c4cc;
+$Color-Border-border-color: #dcdfe6;
+$Color-Border-border-color-light: #e4e7ed;
+$Color-Background-bg-color-page: #f2f3f5;
+$character-title-85: rgba(0, 0, 0, 0.85);
+$Primary-6: #1890ff;
+$Color-Primary-color-primary: #409eff;
+$Color-Primary-color-primary-light-5: #9fceff;
+$color-primary-light-7: #c6e2ff;
+$Color-Warning-color-warning: #e6a23c;
+$Color-Warning-color-success: #67c23a;
+$Color-Warning-color-warning-light-7: #f8e3c5;
+$Color-Background-bg-color-page: #f2f3f5;
+$Color-Fill-fill-color: #f0f2f5;
+$Color-Fill-fill-color-blank: #fff;
+$Color-Fill-fill-color-light: #f5f7fa;
+$Color-Fill-fill-color-lighter: #fafafa;
+$Color-Fill-fill-color-darker: #ebedf0;
+$Color-Info-color-info: #909399;
+$Color-Info-color-info-light-8: #e9e9eb;
+$Color-Info-color-info-light-9: #f4f4f5;
+
+:root {
+  // для доступности в style атрибутах
+  --header-height: 58px;
+}
+$header-height: var(--header-height);
+
+:root {
+  @include general.big-screen {
+    --tree-structure-width: 224px;
+  }
+  @include general.small-screen {
+    --tree-structure-width: 180px;
+  }
+}
+$tree-structure-width: var(--tree-structure-width);
+
+// высота во весь экран (не 100vh, а именно 100% по содержимому) без заголовка
+$main-height: calc(100% - $header-height);
+
+$border-color: $Color-Border-border-color-darker;
+
+$Scrollbar-Width: 6px; // Ширина скроллбара

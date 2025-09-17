@@ -1,0 +1,43 @@
+.modal-sidebar {
+  &__content {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    height: 100%;
+    overflow: auto;
+
+    &-wrapper {
+      max-width: 400px;
+      width: 100%;
+      min-height: 100vh;
+      background: #fff;
+      margin-right: 0;
+      overflow: hidden;
+    }
+  }
+
+  &__header {
+    position: relative;
+    margin-bottom: 16px;
+    padding-right: 32px;
+
+    &__title {
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 28px;
+      margin: 0;
+      text-align: left;
+    }
+    &__close {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 32px;
+      height: 32px;
+      background-color: transparent;
+      border: none;
+      padding: 0px;
+      color: #606266;
+    }
+  }
+}

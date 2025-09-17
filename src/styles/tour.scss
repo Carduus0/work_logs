@@ -1,0 +1,117 @@
+@import '@/styles/variables.scss';
+
+.page-home {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+
+  .header {
+    position: fixed;
+    top: 48px;
+    left: 30px;
+    z-index: 10;
+    width: 200px;
+    text-align: center;
+    color: white;
+    background-color: transparent;
+    z-index: 10;
+    padding:0;
+    pointer-events: none;
+    p{
+      color: white;
+      font-family: Gordita;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 20px;
+    }
+  }
+
+  .use-query-error{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(50%, 50%);
+    color: #fff;
+  }
+
+  .tour-viewer {
+    flex-grow: 1;
+    overflow: hidden;
+    position: relative;
+
+    iframe, .three-canvas {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  .tour-viewer.collapsed {
+    height: 600px; /* Пример высоты для свёрнутого состояния */
+    overflow: hidden; /* Скрыть содержимое, выходящее за пределы */
+  }
+
+  .burger-menu {
+    cursor: pointer;
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    font-size: 24px;
+    z-index: 100;
+    color: white;
+  }
+
+  .side-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 100%;
+    background-color: #f1f1f144;
+    overflow-x: hidden;
+    transition: width 0.4s;
+    z-index: 99;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px; // Достаточно места для бургер-меню
+
+    &.is-open {
+      width: 200px;
+    }
+  }
+
+
+   .resize-button {
+     position: fixed;
+     right: 20px;
+     bottom: 20px;
+     background-color: rgba(0, 0, 0, 0.5); /* Полупрозрачный черный */
+     color: white;
+     border: none;
+     cursor: pointer;
+     padding: 10px;
+     border-radius: 5px;
+     z-index: 101; /* Убедитесь, что кнопка находится поверх других элементов */
+   }
+}
+@media (max-width: 960px) {
+  .page-home .header{
+    top: 8px;
+   // left: calc(50% - 150px);
+  }
+}
+//@media (max-width: 375px)
+// @media (min-width: 375px) and (max-width: 576px)
+// @media (min-width: 576px) and (max-width: 768px)
+// @media (min-width: 768px) and (max-width: 992px)
+// @media (min-width: 992px) and (max-width: 1200px)
+// @media (min-width: 1200px) and (max-width: 1440px)
+//@media (min-width: 1440px) and (max-width: 2560px)
+// @media (min-width: 2560px) and (max-width: 3840px)
+
+/* Touchpoints for different orientations */
+//@media (max-width: 640px) and (orientation: landscape) { /* orientation switch on smaller tablets */ }
+//@media (min-width: 900px) and (orientation: landscape) { /* orientation switch on larger tablets */ }

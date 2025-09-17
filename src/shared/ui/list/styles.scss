@@ -1,0 +1,46 @@
+.list-container {
+  border-radius: 20px;
+  background: inherit;
+  &.no-padding {
+    --n-padding: 0 !important;
+  }
+}
+
+.custom-list-item {
+  &:not(.no-item-padding) {
+    padding: var(--n-padding); // Сохраняем оригинальные отступы Naive UI
+  }
+
+  &:last-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+.list-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: flex-start;
+  gap: v-bind('`${props.titleGap}px`');
+}
+
+.list-title {
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  color: #606266;
+  width: 200px;
+  flex-shrink: 0;
+}
+
+.list-value {
+  display: flex;
+  justify-content: start;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 22px;
+  color: #606266;
+}

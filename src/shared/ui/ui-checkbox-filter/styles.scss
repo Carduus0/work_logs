@@ -1,0 +1,84 @@
+.ui-checkbox-filter {
+  padding: 0 !important;
+  width: auto;
+  min-width: 196px;
+  .n-popconfirm__action {
+    margin-top: 0 !important;
+  }
+  &__trigger-button {
+    background-color: #F0F2F5;
+    border: 1px solid #DCDFE6;
+    font-weight: 500;
+    color: #606266;
+    padding: 0 12px !important;
+
+    &:hover, &:focus, &:focus-visible {
+      background-color: #F0F2F5 !important;
+      color: #606266 !important;
+      border: 1px solid #DCDFE6 !important;;
+      opacity: 0.8;
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: row;
+      gap: 8px;
+      align-items: center;
+
+      &__button-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    &__icon {
+      color: #606266 !important;
+      width: 12px;
+      height: 12px;
+    }
+  }
+  &__items {
+    padding: 0 16px;
+    max-height: 320px;
+    width: 100%;
+    overflow: auto;
+
+    &__item {
+      height: 32px;
+      display: flex;
+      justify-content: left;
+      align-items: center;
+
+      .n-checkbox__label {
+        color: #606266;
+        font-weight: 500;
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+    border-top: 1px solid #DCDFE6;
+
+    &__separator {
+      border-right: 1px solid #DCDFE6;
+    }
+
+    &__button {
+      flex-grow: 1;
+      text-align: center;
+      padding: 5px 16px;
+      border: none;
+      background: none;
+      height: 32px;
+
+      &--accept {
+        color: #409EFF;
+      }
+    }
+  }
+}

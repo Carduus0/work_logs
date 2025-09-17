@@ -1,0 +1,9 @@
+@use '@/styles/variables.scss' as *;
+
+.scene-container {
+  /* Выоста конейтнера - это высота страницы без хэдера (хедер  58px) */
+  height: calc(100vh - $header-height);
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
